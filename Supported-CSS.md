@@ -1,0 +1,27 @@
+## Supported
+
+- All layout properties
+- All positioning properties except for `z-index`
+- `color`
+- `background-color`
+- `background-image` (partially supported, including `mix-blend-mode`)
+- `border-radius`
+- `box-shadow` (partially supported; only single, outer, spread-radius=0)
+- `display`
+- `font-size`
+- `font-family`
+- `font-kerning`
+- `font-stretch`
+- `font-variant-caps`
+- `letter-spacing`
+- `line-height`
+- `opacity: 0`
+- `overflow: hidden`
+- `text-align`
+- `text-decoration: underline`
+- `transform: translateX, translateY`
+- `transform: scaleX, scaleY` on text
+
+## Work in Progress
+
+- `border`
