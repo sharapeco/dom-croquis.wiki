@@ -8,8 +8,7 @@
 - `border-radius`
 - `box-shadow` (partially supported; only single, outer, spread-radius=0)
 - `display`
-- `font-size`
-- `font-family`
+- `font` (`font-style`, `font-variant`, `font-weight`, `font-size`, `font-family`)
 - `font-kerning`
 - `font-stretch`
 - `font-variant-caps`
