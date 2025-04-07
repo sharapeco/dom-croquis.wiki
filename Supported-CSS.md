@@ -20,6 +20,7 @@
 - `text-decoration: underline` (limited to elements that contain only text nodes)
 - `transform: translateX, translateY`
 - `transform: scaleX, scaleY` on text
+- `white-space`
 
 ## Work in Progress
 
