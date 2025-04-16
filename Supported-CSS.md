@@ -5,8 +5,9 @@
 - `color`
 - `background-color`
 - `background-image` (partially supported, including `mix-blend-mode`)
+- `border-style: solid`
 - `border-radius`
-- `box-shadow` (partially supported; only single, outer, spread-radius=0)
+- ~~`box-shadow` (partially supported; only single, outer, spread-radius=0)~~
 - `display`
 - `font` (`font-style`, `font-variant`, `font-weight`, `font-size`, `font-family`)
 - `font-kerning`
@@ -24,4 +25,4 @@
 
 ## Work in Progress
 
-- `border`
+- 💭
