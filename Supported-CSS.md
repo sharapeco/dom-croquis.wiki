@@ -26,3 +26,9 @@
 ## Work in Progress
 
 - 💭
+
+## Not Supported
+
+- `::before`, `::after` pseudo-elements
+- Default appearance of form parts (`input[type=text]`, `input[type=search]`, `input[type=radio]`, `input[type=checkbox]`, `input[type=range]`, `textarea`, `select`, `button`, ...)
+- Media controls (`<audio>`, `<video>`)
