@@ -7,7 +7,7 @@
 - `background-image` (limited supported, including `mix-blend-mode`)
 - `border-style: solid`
 - `border-radius`
-- `box-shadow` (partially supported: `<box-shadow-position> = outset`)
+- `box-shadow` (currently `<blur-radius>` does not work on Safari)
 - `display`
 - `font` (`font-style`, `font-variant`, `font-weight`, `font-size`, `font-family`)
 - `font-kerning`
