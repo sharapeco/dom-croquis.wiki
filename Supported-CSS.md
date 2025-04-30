@@ -22,10 +22,12 @@
 - `transform: translateX, translateY`
 - `transform: scaleX, scaleY` on text (limited)
 - `white-space`
+- `z-index`
 
 ## Work in Progress
 
-- `z-index`
+- `mix-blend-mode`
+- `opacity`
 
 ## Not Supported
 
