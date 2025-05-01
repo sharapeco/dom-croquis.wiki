@@ -4,10 +4,10 @@
 - All positioning properties
 - `color`
 - `background-color`
-- `background-image` (very limited supported)
+- `background-image` (very limited support)
 - `border-style: solid`
 - `border-radius`
-- `box-shadow` (some color of blurred shadow will change on Safari)
+- `box-shadow` (some color of blurred shadow is not accurate on Safari)
 - `display`
 - `font` (`font-style`, `font-variant`, `font-weight`, `font-size`, `font-family`)
 - `font-kerning`
