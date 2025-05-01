@@ -1,7 +1,7 @@
 ## Supported
 
 - All layout properties
-- All positioning properties except for `z-index`
+- All positioning properties
 - `color`
 - `background-color`
 - `background-image` (limited supported, including `mix-blend-mode`)
