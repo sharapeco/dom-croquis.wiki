@@ -7,7 +7,7 @@
 - `background-image` (very limited supported)
 - `border-style: solid`
 - `border-radius`
-- `box-shadow` (currently `<blur-radius>` does not work on Safari)
+- `box-shadow` (some color of blurred shadow will change on Safari)
 - `display`
 - `font` (`font-style`, `font-variant`, `font-weight`, `font-size`, `font-family`)
 - `font-kerning`
@@ -27,7 +27,7 @@
 
 ## Work in Progress
 
-- Blur of `box-shadow` in Safari
+- 💭
 
 ## Not Supported
 
