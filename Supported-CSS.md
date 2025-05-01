@@ -4,7 +4,7 @@
 - All positioning properties
 - `color`
 - `background-color`
-- `background-image` (limited supported, including `mix-blend-mode`)
+- `background-image` (very limited supported)
 - `border-style: solid`
 - `border-radius`
 - `box-shadow` (currently `<blur-radius>` does not work on Safari)
@@ -21,7 +21,7 @@
 - `text-align`
 - `text-decoration: underline` (limited to elements that contain only text nodes)
 - `transform: translateX, translateY`
-- `transform: scaleX, scaleY` on text (limited)
+- `transform: scaleX, scaleY` on text (limited support, for condensed/extended styling)
 - `white-space`
 - `z-index`
 
