@@ -15,7 +15,8 @@
 - `font-variant-caps`
 - `letter-spacing`
 - `line-height`
-- `opacity: 0`
+- `mix-blend-mode`
+- `opacity`
 - `overflow: hidden`
 - `text-align`
 - `text-decoration: underline` (limited to elements that contain only text nodes)
@@ -26,8 +27,7 @@
 
 ## Work in Progress
 
-- `mix-blend-mode`
-- `opacity`
+- Blur of `box-shadow` in Safari
 
 ## Not Supported
 
