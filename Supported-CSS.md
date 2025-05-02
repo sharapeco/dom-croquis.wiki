@@ -3,6 +3,7 @@
 - All layout properties
 - All positioning properties
 - `color`
+- `background-clip` except for `text`
 - `background-color`
 - `background-image` (very limited support)
 - `border-style: solid`
@@ -29,7 +30,14 @@
 
 - 💭
 
-## Not Supported
+## Currently Not Supported
+
+- `background-clip: text`
+- `linear-gradient()`, `conic-gradient()`, `radial-gradient()`
+- `text-shadow`
+- Inline SVG
+
+## Never Supported
 
 - `::before`, `::after` pseudo-elements
 - Default appearance of form parts (`input[type=text]`, `input[type=search]`, `input[type=radio]`, `input[type=checkbox]`, `input[type=range]`, `textarea`, `select`, `button`, ...)
