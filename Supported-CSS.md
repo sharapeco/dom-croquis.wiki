@@ -15,6 +15,7 @@
 - `font-stretch`
 - `font-variant-caps`
 - `letter-spacing`
+- `line-break`
 - `line-height`
 - `mix-blend-mode`
 - `opacity`
@@ -23,7 +24,9 @@
 - `text-decoration: underline` (limited to elements that contain only text nodes)
 - `transform: translateX, translateY`
 - `transform: scaleX, scaleY` on text (limited support, for condensed/extended styling)
+- `visibility`
 - `white-space`
+- `word-break`
 - `z-index`
 
 ## Work in Progress
@@ -33,12 +36,23 @@
 ## Currently Not Supported
 
 - `background-clip: text`
-- `linear-gradient()`, `conic-gradient()`, `radial-gradient()`
+- `background-image:` `linear-gradient()`, `conic-gradient()`, `radial-gradient()`
+- `border-image`
+- `border-style: dashed`, `dotted`, `double`
+- `box-decoration-break`
+- `list-style`
+  - `list-style-image`
+  - `list-style-position`
+  - `list-style-type`
+- `object-fit`
 - `text-shadow`
+- `word-spacing`
 - Inline SVG
 
 ## Never Supported
 
-- `::before`, `::after` pseudo-elements
+- `content` and `::before`, `::after` pseudo-elements
+- `zoom`
+- `-webkit-text-stroke`
 - Default appearance of form parts (`input[type=text]`, `input[type=search]`, `input[type=radio]`, `input[type=checkbox]`, `input[type=range]`, `textarea`, `select`, `button`, ...)
 - Media controls (`<audio>`, `<video>`)
