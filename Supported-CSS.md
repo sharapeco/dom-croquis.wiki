@@ -8,7 +8,7 @@
 - `background-image` (very limited support)
 - `border-style: solid`
 - `border-radius`
-- `box-shadow` (some color of blurred shadow is not accurate on Safari)
+- `box-shadow`
 - `display`
 - `font` (`font-style`, `font-variant`, `font-weight`, `font-size`, `font-family`)
 - `font-kerning`
