@@ -46,6 +46,7 @@
   - `list-style-position`
   - `list-style-type`
 - `object-fit`
+- `outline`
 - `text-shadow`
 - Inline SVG
 
