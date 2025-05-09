@@ -5,7 +5,8 @@
 - `color`
 - `background-clip` except for `text`
 - `background-color`
-- `background-image` (very limited support)
+- `background-image`
+  - `url(...)` (very limited support)
 - `border` (only `border-style: solid`)
 - `border-radius`
 - `box-shadow`
