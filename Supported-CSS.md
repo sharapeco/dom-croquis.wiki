@@ -14,7 +14,7 @@
 - `font-kerning`
 - `font-stretch`
 - `font-variant-caps`
-- `letter-spacing`
+- `letter-spacing` (Safari 18.4+)
 - `line-break`
 - `line-height`
 - `mix-blend-mode`
@@ -27,6 +27,7 @@
 - `visibility`
 - `white-space`
 - `word-break`
+- `word-spacing` (except for negative value)
 - `z-index`
 
 ## Work in Progress
@@ -46,7 +47,6 @@
   - `list-style-type`
 - `object-fit`
 - `text-shadow`
-- `word-spacing`
 - Inline SVG
 
 ## Never Supported
