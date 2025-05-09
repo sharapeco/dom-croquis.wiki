@@ -6,7 +6,7 @@
 - `background-clip` except for `text`
 - `background-color`
 - `background-image` (very limited support)
-- `border-style: solid`
+- `border` (only `border-style: solid`)
 - `border-radius`
 - `box-shadow`
 - `display`
