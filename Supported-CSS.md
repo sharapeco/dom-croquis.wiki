@@ -32,27 +32,26 @@
 
 ## Work in Progress
 
-- 💭
+- `background-image:` `linear-gradient()`, `conic-gradient()`, `radial-gradient()`
+- `text-shadow`
 
 ## Currently Not Supported
 
 - `background-clip: text`
-- `background-image:` `linear-gradient()`, `conic-gradient()`, `radial-gradient()`
 - `border-image`
-- `border-style: dashed`, `dotted`, `double`
-- `box-decoration-break`
-- `list-style`
-  - `list-style-image`
-  - `list-style-position`
-  - `list-style-type`
+- `border-style: dashed`, `dotted`, `double` – will be limited support
 - `object-fit`
-- `outline`
-- `text-shadow`
 - Inline SVG
 
 ## Never Supported
 
-- `content` and `::before`, `::after` pseudo-elements
+- `box-decoration-break` — due to complex calculation of row size
+- `content` and `::before`, `::after` pseudo-elements — due to complexity of CSS parsing
+- `list-style` — create markers manually with grid layout instead
+  - `list-style-image`
+  - `list-style-position`
+  - `list-style-type`
+- `outline` — due to rendering differences between browsers
 - `zoom`
 - `-webkit-text-stroke`
 - Default appearance of form parts (`input[type=text]`, `input[type=search]`, `input[type=radio]`, `input[type=checkbox]`, `input[type=range]`, `textarea`, `select`, `button`, ...)
