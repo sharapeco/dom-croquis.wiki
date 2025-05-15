@@ -23,6 +23,7 @@
 - `overflow: hidden`
 - `text-align`
 - `text-decoration: underline` (limited to elements that contain only text nodes)
+- `text-shadow`
 - `transform: translateX, translateY`
 - `transform: scaleX, scaleY` on text (limited support, for condensed/extended styling)
 - `visibility`
@@ -34,7 +35,6 @@
 ## Work in Progress
 
 - `background-image:` `linear-gradient()`, `conic-gradient()`, `radial-gradient()`
-- `text-shadow`
 
 ## Currently Not Supported
 
